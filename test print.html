@@ -1,0 +1,70 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>안경 처방전</title>
+<style>
+  body { max-width:150mm; margin:0 auto; padding:12mm 8mm; font-family:Arial, sans-serif; line-height:1.4; }
+  div.left { text-align:left; margin-bottom:8px; }
+  div.center { text-align:center; margin-bottom:10px; }
+  table { width:100%; table-layout:fixed; border-collapse:collapse; font-size:13px; word-wrap:break-word; white-space:normal; margin-bottom:12px; }
+  table, td, th { border:1px solid #000; }
+  th { background:#f0f0f0; font-weight:bold; text-align:center; }
+  td { text-align:center; }
+  .bold { font-weight:bold; font-size:14px; }
+  .highlight { background:#e0e0e0; font-weight:bold; font-size:16px; padding:6px; text-align:center; margin-bottom:12px; }
+</style>
+</head>
+<body>
+
+  <!-- 기본 정보 -->
+  <div class="left bold" style="font-size:20px;">이 름: 이름</div>
+  <div class="left bold">연락처: 연 락 처</div>
+  <hr style="border:none; height:1px; background:#000; margin:6px 0;">
+  <div class="left bold">검 사 일: 검사일</div>
+  <hr style="border:none; height:1px; background:#000; margin:6px 0;">
+
+  <!-- OD/OS 표 -->
+  <table>
+    <tr>
+      <th>구분</th><th>SPH</th><th>CYL</th><th>AXIS</th><th>ADD</th>
+      <th>단안PD</th><th>PRISM △</th><th>BASE</th>
+    </tr>
+    <tr>
+      <td class="bold">■ OD</td><td>OD S값</td><td>OD C값</td><td>OD 축값</td><td>OD ADD</td>
+      <td>OD 단안PD</td><td>OD 프리즘</td><td>OD 베이스</td>
+    </tr>
+    <tr>
+      <td class="bold">■ OS</td><td>OS S값</td><td>OS C값</td><td>OS 축값</td><td>OS ADD</td>
+      <td>OS 단안PD</td><td>OS 프리즘</td><td>OS 베이스</td>
+    </tr>
+  </table>
+
+  <!-- 양안 PD 강조 -->
+  <div class="highlight">양안 PD: 양안PD</div>
+
+  <!-- 비고 -->
+  <div class="left bold" style="font-size:14px;">비고: 특이사항</div>
+
+  <!-- 테/렌즈 + 가격 표 -->
+  <table>
+    <tr><th>항목</th><th>제품</th><th>가격</th></tr>
+    <tr><td class="bold">테</td><td>테 브랜드</td><td>테 가격 원</td></tr>
+    <tr><td class="bold">안경렌즈</td><td>안경렌즈 제품</td><td>안경렌즈 가격 원</td></tr>
+  </table>
+
+  <!-- 금액 표 -->
+  <table>
+    <tr><th>총액</th><th>선금</th><th>잔금</th></tr>
+    <tr><td>합 계 원</td><td>선 금 원</td><td class="bold" style="font-size:15px;">잔 금 원</td></tr>
+  </table>
+
+<script>
+  // 페이지 열리면 바로 프린트
+  window.onload = function() {
+    window.print();
+  }
+</script>
+
+</body>
+</html>
